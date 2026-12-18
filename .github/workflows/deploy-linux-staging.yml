@@ -1,11 +1,11 @@
-name: Deploy Linux to Cloudflare staging
+name: Deploy GradStudio to Cloudflare staging
 
 on:
   push:
     branches: [main]
     paths:
-      - 'content/ai/linux/**'
-      - 'reference/ast-syllabus/AI/AST Syllabus/Linux.md'
+      - 'content/**'
+      - 'reference/ast-syllabus/**'
       - '.github/workflows/deploy-linux-staging.yml'
   workflow_dispatch:
 
