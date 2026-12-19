@@ -1,0 +1,62 @@
+name: Normalize GradStudio lesson presentation (verified batch)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/normalize-legal-readiness.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gradstudio-legal-normalization
+  cancel-in-progress: false
+
+jobs:
+  normalize:
+    if: github.repository == 'sabareeshrao/Gradstudio-Content' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Normalize verified source snapshot
+        run: python3 scripts/normalize-lesson-presentation.py --report "$RUNNER_TEMP/normalization.json"
+      - name: Verify every lesson against the locally validated decoded-document digest
+        env:
+          EXPECTED_DIGEST: e5e2d012d793fc530b7e6c5db19e41e54773a3526505f9e6595cdc5e17a44fb4
+        run: |
+          python3 - <<'PY'
+          import base64, concurrent.futures, gzip, hashlib, json, os, re
+          from pathlib import Path
+          r=json.loads((Path(os.environ['RUNNER_TEMP'])/'normalization.json').read_text())
+          assert r['errors']==[], r['errors']
+          assert r['count']==5036, r['count']
+          assert r['changed']==4826, r['changed']
+          assert r['favicons']==13877, r['favicons']
+          packed=re.compile(rb'<script id="gs-lesson-document-gzip"[^>]*>(.*?)</script>',re.S)
+          def digest(path):
+              raw=Path(path).read_bytes()
+              m=packed.search(raw)
+              doc=gzip.decompress(base64.b64decode(m[1])) if m else raw
+              return path,hashlib.sha256(doc).hexdigest()
+          h=hashlib.sha256()
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              for path,sha in pool.map(digest,[x['path'] for x in r['files']]):
+                  h.update((path+'\0'+sha+'\n').encode())
+          assert h.hexdigest()==os.environ['EXPECTED_DIGEST'], h.hexdigest()
+          print('Verified all 5036 lesson documents; 4826 changed, 210 unchanged.')
+          PY
+      - name: Commit only the validated lesson files
+        run: |
+          test "$(git diff --name-only -- content | wc -l)" -eq 4826
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- content
+          git commit -m 'Normalize 4826 lesson wrappers and remove 13877 remote favicon references'
+          git push origin HEAD:main
+          echo "Normalized content commit: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
