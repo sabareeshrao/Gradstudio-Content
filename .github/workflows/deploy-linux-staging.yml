@@ -1,3 +1,4 @@
+# Fresh staging build after the workspace reader compatibility update (no lesson content changes).
 name: Deploy GradStudio to Cloudflare staging
 
 on:
