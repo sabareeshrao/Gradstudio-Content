@@ -1,4 +1,4 @@
-# Deploy the verified legal-readiness lesson batch 15daa68743c3. No further lesson content changes.
+# Deploy shared reader responsive fix 2d0ba7b6122a. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
