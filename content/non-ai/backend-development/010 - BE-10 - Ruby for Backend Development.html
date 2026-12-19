@@ -104,6 +104,150 @@ html body [data-gradstudio-clean-intro] {
   flex: 0 0 auto !important;
 }
 </style>
+<style id="gradstudio-mobile-overflow-fix">
+/* GradStudio: isolate horizontal scrolling from the reading surface. */
+html {
+  max-inline-size: 100% !important;
+  overflow-x: hidden !important;
+  overscroll-behavior-x: none;
+}
+body {
+  max-inline-size: 100% !important;
+  overflow-x: clip !important;
+  overscroll-behavior-x: none;
+}
+.cge-document, .cge-answer {
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+.cge-answer [data-code-block="true"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+/* Keep the header and intermediate wrappers inside the card. */
+.cge-answer [data-code-block="true"] [data-cge-code-flow],
+.cge-answer [data-code-block="true"] > [data-markdown-copy="exclude"],
+.cge-answer [data-code-block="true"] [data-markdown-copy="exclude"] [data-cge-node] {
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+.cge-answer [data-code-block="true"] [data-cge-code-flow] {
+  width: 100% !important;
+}
+.cge-answer [data-code-block="true"] [data-cge-node]::before {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+/* A real bounded scrollport for both captured syntax-highlighted and output blocks. */
+.cge-answer [data-code-block="true"] .chatgpt-code-scrollport,
+.cge-answer [data-code-block="true"] [data-code-block-source="true"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  box-sizing: border-box !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+/* Restore intrinsic line width rather than wrapping or clipping the code. */
+.cge-answer [data-code-block="true"] .chatgpt-code-scrollport > pre,
+.cge-answer [data-code-block="true"] [data-code-block-source="true"] > code {
+  display: block !important;
+  width: max-content !important;
+  min-width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  box-sizing: border-box !important;
+  flex: none !important;
+  overflow: visible !important;
+  white-space: pre !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  user-select: text;
+}
+.cge-answer [data-code-block="true"] .chatgpt-code-scrollport > pre *,
+.cge-answer [data-code-block="true"] [data-code-block-source="true"] > code * {
+  white-space: pre !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  max-width: none !important;
+}
+.cge-answer [data-code-block="true"] .chatgpt-code-scrollport:focus-visible,
+.cge-answer [data-code-block="true"] [data-code-block-source="true"]:focus-visible {
+  outline: 2px solid currentColor !important;
+  outline-offset: -2px !important;
+}
+/* Tables retain their own existing independent scrollport. */
+.cge-answer [data-cge-table-scroll] {
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 1024px), (hover: none) and (pointer: coarse) {
+  .cge-document, .cge-answer,
+  .cge-answer [data-cge-mobile-flow="true"] {
+    max-inline-size: 100% !important;
+    min-inline-size: 0 !important;
+    box-sizing: border-box !important;
+  }
+  .cge-answer [data-d-component="card"] {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    box-sizing: border-box !important;
+  }
+  /* Captured desktop grid tracks inside list items were wider than the phone.
+     Let the list text reflow to the available width. */
+  .cge-answer li > div[data-cge-mobile-flow="true"],
+  .cge-answer [data-d-list-item-content] {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: none !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    box-sizing: border-box !important;
+  }
+  .cge-answer :is(p, li, h1, h2, h3, h4, h5, h6, blockquote, figcaption) {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    box-sizing: border-box !important;
+  }
+  .cge-answer [data-d-text-flow="run"]:not(pre *, code *) {
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+  .cge-answer [data-d-component="table"] > [aria-hidden="true"] {
+    /* Old desktop-only overlay. Native table remains unchanged and scrollable. */
+    display: none !important;
+  }
+}
+</style>
 </head><body><main><header><h1 data-gradstudio-clean-title="">Ruby for Backend Development</h1><p data-gradstudio-clean-intro="">Imagine we are building an inventory application that retrieves products, updates stock quantities and displays information to shop owners.</p><p>Every new feature seems to require the same routing, database and response-handling code.</p><p>Can we eliminate this repetitive work without losing control over how our application behaves?</p></header><section><h2>Phase 1 — Building with expressive programming</h2><article class="card" id="idea-01"><div class="caption">IDEA 01 / 20</div><h3>Why do similar web applications require so much repeated work?</h3><svg viewBox="0 0 340 164" role="img" xmlns="http://www.w3.org/2000/svg"><text x="57" y="14" font-size="11" text-anchor="middle" fill="currentColor" font-weight="600">Products</text><rect x="8" y="24" width="98" height="19" rx="3" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6"/><text x="57" y="37" font-size="10.5" text-anchor="middle" fill="currentColor">Routing</text><rect x="8" y="48" width="98" height="19" rx="3" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6"/><text x="57" y="61" font-size="10.5" text-anchor="middle" fill="currentColor">Database</text><rect x="8" y="72" width="98" height="19" rx="3" fill="#16a34a" fill-opacity="0.14" stroke="#16a34a"/><text x="57" y="85" font-size="10.5" text-anchor="middle" fill="currentColor">Rendering</text><path d="M57 94 V105 H170 V114" stroke="#94a3b8" stroke-width="1" fill="none" fill-opacity="1" stroke-opacity="1"/><text x="170" y="14" font-size="11" text-anchor="middle" fill="currentColor" font-weight="600">Customers</text><rect x="121" y="24" width="98" height="19" rx="3" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6"/><text x="170" y="37" font-size="10.5" text-anchor="middle" fill="currentColor">Routing</text><rect x="121" y="48" width="98" height="19" rx="3" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6"/><text x="170" y="61" font-size="10.5" text-anchor="middle" fill="currentColor">Database</text><rect x="121" y="72" width="98" height="19" rx="3" fill="#16a34a" fill-opacity="0.14" stroke="#16a34a"/><text x="170" y="85" font-size="10.5" text-anchor="middle" fill="currentColor">Rendering</text><path d="M170 94 V105 H170 V114" stroke="#94a3b8" stroke-width="1" fill="none" fill-opacity="1" stroke-opacity="1"/><text x="283" y="14" font-size="11" text-anchor="middle" fill="currentColor" font-weight="600">Orders</text><rect x="234" y="24" width="98" height="19" rx="3" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6"/><text x="283" y="37" font-size="10.5" text-anchor="middle" fill="currentColor">Routing</text><rect x="234" y="48" width="98" height="19" rx="3" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6"/><text x="283" y="61" font-size="10.5" text-anchor="middle" fill="currentColor">Database</text><rect x="234" y="72" width="98" height="19" rx="3" fill="#16a34a" fill-opacity="0.14" stroke="#16a34a"/><text x="283" y="85" font-size="10.5" text-anchor="middle" fill="currentColor">Rendering</text><path d="M283 94 V105 H170 V114" stroke="#94a3b8" stroke-width="1" fill="none" fill-opacity="1" stroke-opacity="1"/><rect x="25" y="115" width="290" height="29" rx="5" fill="#8b5cf6" fill-opacity="0.09" stroke="#8b5cf6"/><rect x="34" y="122" width="88" height="15" rx="3" fill="#3b82f6" fill-opacity="0.5"/><rect x="126" y="122" width="88" height="15" rx="3" fill="#8b5cf6" fill-opacity="0.5"/><rect x="218" y="122" width="88" height="15" rx="3" fill="#16a34a" fill-opacity="0.5"/><text x="170" y="160" font-size="11" text-anchor="middle" fill="#8b5cf6">One reusable application foundation</text></svg><p>Products, customers and orders require similar infrastructure. Instead of rebuilding it for every resource, create reusable mechanisms and predictable defaults.</p><p><strong>Starting idea:</strong> Eliminate repetitive application infrastructure.</p></article><article class="card" id="idea-02"><div class="caption">IDEA 02 / 20</div><h3>Give data its own behavior</h3><svg viewBox="0 0 340 143" role="img" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="6" width="157" height="130" rx="6" fill="#8b5cf6" fill-opacity="0.045" stroke="#8b5cf6"/><text x="84.5" y="22" font-size="11" text-anchor="middle" fill="#8b5cf6" font-weight="600">Product object</text><path d="M18 46 L43 33 L68 46 L43 59 Z M18 46 V72 L43 85 L68 72 V46 M43 59 V85" stroke="#3b82f6" stroke-width="1" fill="#3b82f6" fill-opacity="0.14" stroke-opacity="1"/><text x="81" y="52" font-size="11" text-anchor="start" fill="currentColor">ID: 2</text><text x="81" y="73" font-size="12" text-anchor="start" fill="currentColor">Stock: 12</text><rect x="16" y="100" width="137" height="24" rx="4" fill="#8b5cf6" fill-opacity="0.13"/><text x="84.5" y="116" font-size="11" text-anchor="middle" fill="currentColor" font-family="monospace">available?</text><path d="M171 112 H191 V64 H208 l-5 -4 m5 4 l-5 4" stroke="#16a34a" stroke-width="1.5" fill="none" fill-opacity="1" stroke-opacity="1"/><text x="256" y="22" font-size="11" text-anchor="middle" fill="currentColor">Evaluate stock</text><text x="256" y="44" font-size="15" text-anchor="middle" fill="currentColor" font-family="monospace">12 &gt; 0</text><circle cx="256" cy="78" r="20" fill="#16a34a" fill-opacity="0.12" stroke="#16a34a"/><path d="M246 78 l7 7 l13 -15" stroke="#16a34a" stroke-width="2" fill="none" fill-opacity="1" stroke-opacity="1"/><text x="256" y="116" font-size="12" text-anchor="middle" fill="#16a34a">true</text></svg><p>Combine a product's state with operations that understand that state.</p><div class="code"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">InventoryItem</span>
 <span class="w">  </span><span class="k">def</span><span class="w"> </span><span class="nf">initialize</span><span class="p">(</span><span class="n">stock</span><span class="p">)</span>
 <span class="w">    </span><span class="vi">@stock</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stock</span>
