@@ -1,4 +1,4 @@
-# Fresh staging build after the workspace reader compatibility update (no lesson content changes).
+# Deploy the verified legal-readiness lesson batch 15daa68743c3. No further lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
