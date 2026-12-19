@@ -7,3 +7,15 @@ GradStudio is an independent educational project. Some instructional material wa
 - Other lessons include source links and references. The presence of a link, or an AI-generated response, is not a license to reproduce third-party protected material. Preserve license/copyright notices on any verified reused material.
 
 Reader packaging normalization removes legacy assistant labels, private conversation/export identifiers, compatibility notes and remote favicon image URLs. It preserves the original educational content and offline lesson diagrams. The content repository does not provide formal trademark clearance, complete third-party provenance, or an exhaustive originality guarantee. Reports about specific material can be directed to the repository maintainer at https://github.com/sabareeshrao (avoid private data in public issues).
+
+## Approved local citation icons
+
+The following official images are used only to identify educational source references, not as GradStudio branding. GradStudio is not sponsored, approved or endorsed by any of these projects or companies. All embedded image files are unmodified; only the CSS sizing and cropping are adjusted.
+
+- **Python**: Python Software Foundation favicon ([source](https://github.com/python/pythondotorg/blob/main/static/favicon.ico)); [PSF trademark FAQ](https://www.python.org/psf/trademarks-faq/).
+- **Rust**: Rust Project logo; Rust and the Rust logo are trademarks of the Rust Foundation. [Official website favicon](https://github.com/rust-lang/www.rust-lang.org/blob/main/static/images/favicon-32x32.png); [artwork credit](https://github.com/rust-lang/rust-artwork/tree/main/logo), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [trademark policy](https://rustfoundation.org/policy/rust-trademark-policy/).
+- **Git**: Git logo by Jason Long, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [Official logo credit](https://git-scm.com/downloads/logos), [favicon source](https://github.com/git-scm/gitsou.com/blob/master/public/favicon.png). Git and the Git logo are trademarks or registered trademarks of Software Freedom Conservancy, Inc.; [trademark policy](https://git-scm.com/about/trademark).
+- **PHP**: PHP logo by Colin Viebrock, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Official website icon](https://www.php.net/images/logos/php-icon.png) and [download terms](https://www.php.net/download-logos.php).
+- **TypeScript**: Microsoft TypeScript mark and [official favicon](https://github.com/microsoft/TypeScript-Website/blob/v2/packages/typescriptlang-org/static/favicon.ico); [brand guidelines](https://www.typescriptlang.org/branding/).
+
+The manifest [approved-source-icons.json](legal/approved-source-icons.json) records the official asset blob identities and exact before/after decoded-document hashes. Only 890 reviewed occurrences in 270 lessons receive these assets; all 12,987 other source-icon references continue to use the original GradStudio neutral mark. Unlisted domains are not asserted to be unlawful; their logo permission is unverified or conditioned on a different use. Review all clearances before commercial production.
