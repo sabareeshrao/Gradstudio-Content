@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GradStudio — Live tiles</title>
+  <link rel="icon" href="../mark.svg">
+  <link rel="preload" href="../DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../library.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="tiles.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+  <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 7 0 1 1 16 0v2"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  <symbol id="hold" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+  <symbol id="skip" viewBox="0 0 24 24"><path d="M5 5v14l10-7Z" fill="currentColor"/><path d="M19 5v14" stroke-width="3"/></symbol>
+</svg>
+<header>
+  <a class="brand" href="./">GradStudio<span></span></a>
+  <nav aria-label="Library">
+    <button data-group="ai">Intelligence</button>
+    <button data-group="eng">Engineering</button>
+    <button id="shortcut" aria-label="Search subjects"><svg><use href="#lens"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+    <button id="account" aria-label="Account and saved lessons"><svg><use href="#person"/></svg><span>Account</span><svg class="chevron" viewBox="0 0 10 6"><path d="m1 1 4 4 4-4"/></svg></button>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="wordmark">
+    <div class="copy">
+      <h1 id="wordmark">GradStudio</h1>
+      <p class="tag">The engineering library</p>
+      <div class="dash"></div>
+      <h2>Start with a question, not a definition.</h2>
+      <p class="intro">How does a model learn? What happens when a program runs? Work through the diagrams, mathematics and code.</p>
+    </div>
+    <div class="art" role="group" aria-label="Live subjects">
+      <svg class="geometry" viewBox="0 0 834 464" aria-hidden="true">
+        <circle cx="683" cy="130" r="130" fill="#0027a7"/>
+        <path fill="#ffbe00" d="M84 123h125V61h251v123H84zM484 400h169v46H484z"/>
+        <path fill="#141414" d="M221 79h512v156H221zM151 268h581v100H151z"/>
+        <g stroke="#161616" fill="none" stroke-width="4.4">
+          <circle cx="161" cy="282" r="82"/><circle cx="161" cy="282" r="71"/>
+          <circle cx="161" cy="282" r="60"/><circle cx="161" cy="282" r="49"/>
+        </g>
+        <path fill="#c90911" d="M41 276h174v61H41zM289 198h140v121H289z"/>
+        <circle cx="215" cy="388" r="76" fill="#c90911"/>
+        <path fill="#18844b" d="M713 156h121v64H713z"/>
+      </svg>
+      <div id="tiles"></div>
+      <div class="controls">
+        <button id="motion" aria-label="Pause tiles" title="Pause tiles"><svg><use href="#hold"/></svg></button>
+        <button id="next" aria-label="Change a tile" title="Change a tile"><svg><use href="#skip"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section class="find" aria-labelledby="find-title">
+    <h2 id="find-title">Find a subject.</h2>
+    <p>Search programming, AI, databases, computing and infrastructure.</p>
+    <form role="search">
+      <svg aria-hidden="true"><use href="#lens"/></svg>
+      <input id="query" type="search" aria-label="Search subjects, tools and ideas" placeholder="Search subjects, tools and ideas…" autocomplete="off" aria-controls="suggestions">
+      <kbd>Ctrl K</kbd><button>Search</button>
+    </form>
+    <div id="suggestions" hidden></div>
+  </section>
+</main>
+<dialog aria-labelledby="title">
+  <div class="toolbar">
+    <button id="back" aria-label="Go back"><svg><use href="#arrow"/></svg></button>
+    <h2 id="title"></h2>
+    <button id="save">Save</button>
+    <button id="close" aria-label="Close"><svg><use href="#x"/></svg></button>
+  </div>
+  <div id="filters"></div>
+  <div id="list"></div>
+  <footer></footer>
+</dialog>
+</body>
+</html>
