@@ -8,16 +8,16 @@
   const dots = Array.from({length:9},(_,i)=>dot(174+i%3*12,71+Math.floor(i/3)*12,3,'#141414')).join('');
   // Left, top, width, height, optical center, mark height, text size, safe text width, pattern.
   const slots = [
-    [99,29,200,143,100,74,28,127,dot(0,0,68,blue)+path('M166 0h4v143h-4zM176 0h4v143h-4zM186 0h4v143h-4zM196 0h4v143h-4z')],
-    [301,37,206,142,94,78,29,131,dot(206,142,62,paper)],
+    [99,29,200,143,100,74,28,121,dot(0,0,68,blue)+path('M166 0h4v143h-4zM176 0h4v143h-4zM186 0h4v143h-4zM196 0h4v143h-4z')],
+    [301,37,206,142,87,78,29,109,dot(206,142,62,paper)],
     [519,47,218,128,85,69,25,151,dot(218,0,56,gold)+dots],
     [162,181,190,114,117,55,26,126,dot(-7,101,56,'#ff8500')],
     [352,182,235,119,105,56,25,164,path('M197 13h29q-4 24-29 24zM197 42h29q-4 24-29 24zM197 72h29q-4 29-29 29z')],
-    [594,180,198,114,89,56,25,150,dot(198,119,45,green)],
+    [594,180,198,114,89,56,25,144,dot(198,119,45,green)],
     [0,301,179,126,64,64,28,99,dot(179,160,87,gold)],
     [178,301,200,126,79,53,26,133,path('M129 126v-21h23V85h23V65h25v61z',green)],
     [377,301,204,126,81,46,26,126,dot(177,0,46,red)+path('M11 126l17-25h9l-17 25zm15 0 17-25h9l-17 25zm15 0 17-25h9l-17 25zm15 0 17-25h9l-17 25zm15 0 17-25h9l-17 25z',paper)],
-    [540,301,234,126,104,56,26,133,dot(228,138,70,blue)+dot(204,16,7.6,green)+dot(204,36,7.6,gold)+dot(204,56,7.6,red)]
+    [540,301,234,126,104,56,26,128,dot(228,138,70,blue)+dot(204,16,7.6,green)+dot(204,36,7.6,gold)+dot(204,56,7.6,red)]
   ];
   const outline = (d,w=5) => '<path d="'+d+'" fill="none" stroke="currentColor" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/>';
   const snake='M13 10V6Q13 1 23 1H27Q37 1 37 7V17Q37 23 31 23H17Q11 23 11 30V35H7Q1 35 1 24Q1 13 7 13H24V10Z';
@@ -131,7 +131,8 @@
   let paused=reduce.matches,visible=true,timer,recent=[],last=[],bag=[];
   function slide(tile){
     const used=new Set(tiles.flatMap(t=>[t.key,t.incoming]));
-    const available=pool.filter(k=>!used.has(k)&&!recent.includes(k));
+    const available=pool.filter(k=>!used.has(k)&&!recent.includes(k)&&
+      (tile.layout[7]>=120||(shortNames[k]||catalog.get(k).name).length<=9));
     const key=pick(available);
     if(!key)return;
     recent=[key,...recent].slice(0,Math.min(20,pool.length-14));
