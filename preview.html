@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GradStudio responsive preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f9;font:16px system-ui;color:#171727}
+header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center;padding:12px}
+select,a{padding:9px;border-radius:10px;border:1px solid #ccc;background:#fff;font:inherit;color:inherit;text-decoration:none}
+iframe{display:block;border:none;width:390px;height:844px;background:white;box-shadow:0 0 24px #10132a20;margin:0 auto}
+</style></head>
+<body><header>GradStudio <select aria-label="Viewport width">
+<option>320</option><option selected>390</option><option>430</option><option>768</option><option>1024</option><option>1280</option><option>1440</option></select>px <a href="./">Open full page</a></header>
+<iframe src="./" title="GradStudio homepage"></iframe>
+<script>document.querySelector('select').onchange=e=>document.querySelector('iframe').style.width=e.target.value+'px'</script></body></html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GradStudio — Visual lessons in AI and engineering</title>
+<meta name="description" content="Explore visual lessons in artificial intelligence and software engineering, from Python basics to neural networks.">
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="image" href="ribbons.webp">
+<link rel="preload" as="image" href="subjects.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="library.js"></script>
+<script defer src="shorts.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="home">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 5q0-2 2-2h10q2 0 2 2v16l-7-5-7 5Z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</svg>
+<header><div class="bar">
+<a href="#home" class="brand"><img src="mark.svg" alt="">GradStudio</a>
+<nav aria-label="Main"><a href="#home" class="current">Home</a>
+<div class="dropdown"><button id="subjects" aria-expanded="false" aria-controls="menu">Subjects <svg><use href="#chev"/></svg></button>
+<div id="menu" hidden><button data-cat="all">All subjects</button><button data-cat="ai">Artificial Intelligence</button><button data-cat="eng">Software Engineering</button></div></div>
+<a href="#shorts">Shorts</a></nav>
+<button class="pill" id="saved"><svg><use href="#bookmark"/></svg>Saved</button>
+<button id="mobile" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main>
+<section class="hero" aria-label="Explore GradStudio">
+<h1>Learn tech, <em>visually.</em></h1>
+<p>Explore <span id="count"></span> visual lessons in AI and software engineering.</p>
+<div class="search-area">
+<form role="search" id="search"><svg><use href="#find"/></svg>
+<input type="search" id="query" autocomplete="off" placeholder="Search subjects and lessons…" aria-label="Search subjects and lessons" aria-controls="suggestions" aria-expanded="false" role="combobox">
+<kbd>Ctrl K</kbd><button class="dark round" aria-label="Search"><svg><use href="#arrow"/></svg></button></form>
+<div id="suggestions" hidden></div></div>
+<div class="deck" id="featured" role="region" aria-label="Featured subjects" tabindex="0"></div>
+<div class="controls" id="feature-nav"></div>
+</section>
+<section id="paths" class="wrap">
+<div class="heading"><h2>Choose your path</h2><button data-cat="all" class="more">All subjects <svg><use href="#arrow"/></svg></button></div>
+<div class="paths">
+<button data-cat="ai" class="path ai"><span class="art"></span><span class="meta"></span><strong>Artificial<br> Intelligence</strong><span class="action">Explore AI <svg><use href="#arrow"/></svg></span></button>
+<button data-cat="eng" class="path eng"><span class="art"></span><span class="meta"></span><strong>Software<br> Engineering</strong><span class="action">Explore engineering <svg><use href="#arrow"/></svg></span></button>
+</div></section>
+<section id="shorts" class="wrap">
+<div class="heading"><h2>GradStudio Shorts</h2><button id="all-shorts" class="more">All Shorts <svg><use href="#arrow"/></svg></button></div>
+<div class="deck" id="posters" role="region" aria-label="Shorts" tabindex="0"></div><div class="controls" id="short-nav"></div>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#home"><img src="mark.svg" alt="">GradStudio</a><a href="#home">Back to top ↑</a></footer>
+<dialog id="panel" aria-labelledby="title">
+<div class="top"><button class="round back" aria-label="Back" hidden><svg><use href="#arrow"/></svg></button><h2 id="title"></h2><button id="save" class="round" hidden><svg><use href="#bookmark"/></svg></button><button class="round close" aria-label="Close"><svg><use href="#x"/></svg></button></div>
+<div id="filters"></div><div id="results"></div><div id="bottom"></div>
+</dialog>
+</body></html>
