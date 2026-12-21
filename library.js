@@ -1,4 +1,4 @@
-const sourceRevision = "47fa1d2acd1d98394409b52171b2daed3cea1824";
+const sourceRevision = "2ee6f978fad133c2402b795ee0582ce4457f219d";
 const library = [
  {
   "key": "agentic-ai",
@@ -2027,6 +2027,22 @@ const library = [
   ]
  },
  {
+  "key": "android",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Android",
+   "002 - 1.2 - Android Architecture and Execution Environment",
+   "003 - 1.3 - Android Studio and Development Setup",
+   "004 - 1.4 - Android Project Structure",
+   "005 - 1.5 - Android Application Debugging Basics",
+   "006 - 2.1 - Kotlin Syntax and Data Types",
+   "007 - 2.2 - Control Flow and Functions",
+   "008 - 2.3 - Null Safety and Kotlin Collections",
+   "009 - 2.4 - Object-Oriented Kotlin",
+   "010 - 2.5 - Functional and Idiomatic Kotlin"
+  ]
+ },
+ {
   "key": "angular",
   "dir": "content/non-ai",
   "files": [
@@ -2516,6 +2532,38 @@ const library = [
   ]
  },
  {
+  "key": "bi-analyst",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Business Intelligence",
+   "002 - 1.2 - The BI Analyst Role",
+   "003 - 1.3 - Business Processes and Decision-Making",
+   "004 - 1.4 - BI Lifecycle and Analytical Workflow",
+   "005 - 1.5 - BI Tools and Technology Ecosystem",
+   "006 - 2.1 - Business Question Formulation",
+   "007 - 2.2 - Metrics and Key Performance Indicators",
+   "008 - 2.3 - Financial and Commercial Metrics",
+   "009 - 2.4 - Customer and Operational Metrics",
+   "010 - 2.5 - Requirements Gathering and Reporting Specifications"
+  ]
+ },
+ {
+  "key": "blockchain",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Blockchain",
+   "002 - 1.2 - Trust and Decentralization",
+   "003 - 1.3 - Blockchain Architecture",
+   "004 - 1.4 - Blockchain State and Ledger Models",
+   "005 - 1.5 - Blockchain Ecosystem and Development Environment",
+   "006 - 2.1 - Cryptographic Hash Functions",
+   "007 - 2.2 - Public-Key Cryptography and Digital Signatures",
+   "008 - 2.3 - Hash Chains and Merkle Trees",
+   "009 - 2.4 - Cryptographic Commitments and State Proofs",
+   "010 - 2.5 - Cryptographic Key Management"
+  ]
+ },
+ {
   "key": "bootstrap",
   "dir": "content/non-ai",
   "files": [
@@ -2858,6 +2906,7 @@ const library = [
   "dir": "content/non-ai",
   "files": [
    "001 - 1.1 - Introduction to Computer Networks",
+   "002 - 1.2 - Network Types and Architectures",
    "003 - 1.3 - Network Topologies",
    "004 - 1.4 - Network Devices and Their Responsibilities",
    "005 - 1.5 - Network Communication and Performance",
@@ -2866,6 +2915,22 @@ const library = [
    "008 - 2.3 - TCP-IP Protocol Suite",
    "009 - 2.4 - Encapsulation and Decapsulation",
    "010 - 2.5 - Packet Switching and End-to-End Communication"
+  ]
+ },
+ {
+  "key": "computer-science",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Computer Science",
+   "002 - 1.2 - Computational Thinking",
+   "003 - 1.3 - Number Systems and Digital Representation",
+   "004 - 1.4 - Data Representation in Computers",
+   "005 - 1.5 - Boolean Logic and Digital Operations",
+   "006 - 2.1 - Sets and Relations",
+   "007 - 2.2 - Functions and Mathematical Notation",
+   "008 - 2.3 - Logic and Proof Techniques",
+   "009 - 2.4 - Combinatorics and Probability",
+   "010 - 2.5 - Discrete Structures and Recurrences"
   ]
  },
  {
@@ -3023,6 +3088,20 @@ const library = [
   ]
  },
  {
+  "key": "cryptography",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Cryptography",
+   "002 - 1.2 - Cryptographic Systems and Terminology",
+   "004 - 1.4 - Classical Transposition and Historical Cryptography",
+   "005 - 1.5 - One-Time Pads and Perfect Secrecy",
+   "006 - 2.1 - Number Systems and Binary Operations",
+   "007 - 2.2 - Modular Arithmetic",
+   "008 - 2.3 - Number Theory",
+   "009 - 2.4 - Algebraic Structures and Finite Fields"
+  ]
+ },
+ {
   "key": "css",
   "dir": "content/non-ai",
   "files": [
@@ -3036,6 +3115,22 @@ const library = [
    "008 - 2.3 - Attribute Selectors",
    "009 - 2.4 - Pseudo-Classes",
    "010 - 2.5 - Pseudo-Elements and Advanced Selectors"
+  ]
+ },
+ {
+  "key": "cybersecurity",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Cybersecurity",
+   "002 - 1.2 - Threats, Adversaries and Attack Surfaces",
+   "003 - 1.3 - Security Principles and Mindset",
+   "004 - 1.4 - Security Risk Fundamentals",
+   "005 - 1.5 - Cybersecurity Domains and Learning Environment",
+   "006 - 2.1 - Computer Hardware and Trusted Execution",
+   "007 - 2.2 - Operating System Architecture",
+   "008 - 2.3 - File Systems and Permissions",
+   "009 - 2.4 - Processes, Services and System Resources",
+   "010 - 2.5 - System Hardening Fundamentals"
   ]
  },
  {
@@ -3161,16 +3256,6 @@ const library = [
   "key": "data-engineering",
   "dir": "content/non-ai",
   "files": [
-   "DE-28 - CAP Theorem (duplicate)",
-   "DE-29 - OLTP vs OLAP (duplicate)",
-   "DE-31 - Database Indexing (duplicate)",
-   "DE-32 - Transactions and ACID (duplicate)",
-   "DE-36 - Relational Databases (duplicate)",
-   "DE-37 - MySQL (duplicate)",
-   "DE-38 - PostgreSQL (duplicate)",
-   "DE-39 - MariaDB (duplicate)",
-   "DE-40 - Amazon Aurora DB (duplicate)",
-   "DE-41 - Oracle Database (duplicate)",
    "DE-1 - What Is Data Engineering",
    "DE-2 - Data Engineering vs Data Science",
    "DE-3 - Skills and Responsibilities of a Data Engineer",
@@ -3756,6 +3841,7 @@ const library = [
   "key": "elasticsearch",
   "dir": "content/non-ai",
   "files": [
+   "001 - 1.1 - Introduction to Elasticsearch",
    "002 - 1.2 - Full-Text Search Fundamentals",
    "003 - 1.3 - Apache Lucene and Inverted Indexes",
    "004 - 1.4 - Elasticsearch Core Building Blocks",
@@ -3813,6 +3899,38 @@ const library = [
    "008 - 2.3 - Operators and Expressions",
    "009 - 2.4 - Conditional Logic and Pattern Matching",
    "010 - 2.5 - Loops and Iterative Programming"
+  ]
+ },
+ {
+  "key": "forward-deployed-engineer",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Forward Deployed Engineering",
+   "002 - 1.2 - The Forward Deployed Engineer Role",
+   "003 - 1.3 - Customer Context and Enterprise Workflows",
+   "004 - 1.4 - Outcome-Oriented Technical Delivery",
+   "005 - 1.5 - Engagement Lifecycle and Working Practices",
+   "006 - 2.1 - Technical Discovery and Stakeholder Interviews",
+   "007 - 2.2 - Workflow and Problem Analysis",
+   "008 - 2.3 - Requirements and Acceptance Criteria",
+   "009 - 2.4 - Solution Scoping and Feasibility",
+   "010 - 2.5 - Solution Proposals and Technical Communication"
+  ]
+ },
+ {
+  "key": "frontend",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Frontend Development",
+   "002 - 1.2 - How the Web Works",
+   "003 - 1.3 - Browser Architecture and Rendering",
+   "004 - 1.4 - Development Environment and Workflow",
+   "005 - 1.5 - Web Application Architecture",
+   "006 - 2.1 - HTML Fundamentals",
+   "007 - 2.2 - Links, Lists and Media",
+   "008 - 2.3 - Semantic HTML and Page Structure",
+   "009 - 2.4 - HTML Forms and Input Elements",
+   "010 - 2.5 - HTML Tables, Metadata and Progressive Enhancement"
   ]
  },
  {
@@ -4315,6 +4433,21 @@ const library = [
    "008 - 2.3 - Digital and Analog Signals",
    "009 - 2.4 - GPIO and Peripheral Interfacing",
    "010 - 2.5 - Circuit Prototyping and Hardware Diagnostics"
+  ]
+ },
+ {
+  "key": "ios",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to iOS Development",
+   "002 - 1.2 - iOS Platform Architecture",
+   "003 - 1.3 - Xcode and Development Environment",
+   "004 - 1.4 - iOS Project Structure and Build Configuration",
+   "006 - 2.1 - Swift Syntax and Data Types",
+   "007 - 2.2 - Control Flow and Functions",
+   "008 - 2.3 - Optionals and Collections",
+   "009 - 2.4 - Swift Types and Object-Oriented Programming",
+   "010 - 2.5 - Advanced Swift Language Concepts"
   ]
  },
  {
@@ -4915,6 +5048,22 @@ const library = [
   ]
  },
  {
+  "key": "jquery",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to jQuery",
+   "002 - 1.2 - Web Development Foundations for jQuery",
+   "003 - 1.3 - JavaScript Essentials for jQuery",
+   "004 - 1.4 - Installing and Configuring jQuery",
+   "005 - 1.5 - Creating the First jQuery Application",
+   "006 - 2.1 - Understanding jQuery Objects",
+   "007 - 2.2 - Basic jQuery Selectors",
+   "008 - 2.3 - Attribute and Structural Selectors",
+   "009 - 2.4 - jQuery-Specific Selector Extensions",
+   "010 - 2.5 - Selector Context and Collection Processing"
+  ]
+ },
+ {
   "key": "json",
   "dir": "content/non-ai",
   "files": [
@@ -5104,7 +5253,14 @@ const library = [
   "files": [
    "001 - 1.1 - Introduction to Mathematical Thinking",
    "002 - 1.2 - Natural Numbers and Integers",
-   "003 - 1.3 - Rational and Irrational Numbers"
+   "003 - 1.3 - Rational and Irrational Numbers",
+   "004 - 1.4 - Factors, Multiples and Divisibility",
+   "005 - 1.5 - Number Bases and Scientific Notation",
+   "006 - 2.1 - Arithmetic Operations",
+   "007 - 2.2 - Fraction and Decimal Arithmetic",
+   "008 - 2.3 - Ratios and Proportions",
+   "009 - 2.4 - Percentages and Applied Arithmetic",
+   "010 - 2.5 - Measurement and Approximation"
   ]
  },
  {
@@ -5405,12 +5561,29 @@ const library = [
    "001 - 1.1 - Introduction to Pandas",
    "002 - 1.2 - Installation and Working Environment",
    "003 - 1.3 - Understanding Series",
+   "004 - 1.4 - Understanding DataFrames",
    "005 - 1.5 - Inspecting Datasets",
    "006 - 2.1 - Creating DataFrames",
    "007 - 2.2 - Understanding Pandas Data Types",
    "008 - 2.3 - Type Conversion and Inference",
    "009 - 2.4 - Understanding Index Objects",
    "010 - 2.5 - Label Alignment and Arithmetic"
+  ]
+ },
+ {
+  "key": "parallel-computing",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Computing and Parallel Execution Fundamentals",
+   "002 - 1.2 - Motivation and Evolution of Parallel Computing",
+   "003 - 1.3 - Forms of Parallelism",
+   "004 - 1.4 - Parallel Computational Models",
+   "005 - 1.5 - Parallel Computing Terminology and Workloads",
+   "006 - 2.1 - Computational Complexity Foundations",
+   "007 - 2.2 - Work, Span and Dependency Graphs",
+   "008 - 2.3 - Speedup and Parallel Efficiency",
+   "009 - 2.4 - Amdahl's Law and Gustafson's Law",
+   "010 - 2.5 - Scalability and Communication Cost Models"
   ]
  },
  {
@@ -5574,6 +5747,22 @@ const library = [
    "008 - 2.3 - Data Storage Modes",
    "009 - 2.4 - Live Connections and Composite Models",
    "010 - 2.5 - Data Source Configuration and Refresh"
+  ]
+ },
+ {
+  "key": "product-manager",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Product Management",
+   "002 - 1.2 - The Product Manager Role",
+   "003 - 1.3 - Product Types and Business Context",
+   "004 - 1.4 - Product Lifecycle",
+   "005 - 1.5 - Product Thinking and Problem Solving",
+   "006 - 2.1 - Customer and User Understanding",
+   "007 - 2.2 - Qualitative User Research",
+   "008 - 2.3 - Quantitative Customer Research",
+   "009 - 2.4 - Customer Journey and Problem Discovery",
+   "010 - 2.5 - Continuous Discovery and Validation"
   ]
  },
  {
@@ -6019,6 +6208,22 @@ const library = [
   ]
  },
  {
+  "key": "react-native",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to React Native",
+   "002 - 1.2 - Development Tools and Project Setup",
+   "003 - 1.3 - Project Structure and Configuration",
+   "004 - 1.4 - React Native Application Architecture",
+   "005 - 1.5 - First React Native Application",
+   "006 - 2.1 - JavaScript Language Fundamentals",
+   "007 - 2.2 - Objects, Arrays and Data Transformations",
+   "008 - 2.3 - Modern JavaScript and Modules",
+   "009 - 2.4 - Asynchronous JavaScript",
+   "010 - 2.5 - TypeScript for React Native"
+  ]
+ },
+ {
   "key": "react",
   "dir": "content/non-ai",
   "files": [
@@ -6055,6 +6260,7 @@ const library = [
   "dir": "content/non-ai",
   "files": [
    "001 - 1.1 - Introduction to Ruby on Rails",
+   "002 - 1.2 - Web Application Foundations",
    "003 - 1.3 - Installing Ruby and Rails",
    "004 - 1.4 - Creating the First Rails Application",
    "005 - 1.5 - Rails Command-Line Development Workflow",
@@ -6063,6 +6269,21 @@ const library = [
    "008 - 2.3 - Ruby Methods, Blocks and Closures",
    "009 - 2.4 - Object-Oriented Ruby",
    "010 - 2.5 - Advanced Ruby Features Used by Rails"
+  ]
+ },
+ {
+  "key": "ruby",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Ruby",
+   "002 - 1.2 - Installing Ruby and Development Tools",
+   "003 - 1.3 - Interactive Ruby and Program Execution",
+   "004 - 1.4 - Ruby Syntax and Program Structure",
+   "005 - 1.5 - First Ruby Programs",
+   "006 - 2.1 - Variables, Constants and Dynamic Typing",
+   "007 - 2.2 - Numbers and Arithmetic",
+   "008 - 2.3 - Strings and Text Manipulation",
+   "010 - 2.5 - Operators and Expression Evaluation"
   ]
  },
  {
@@ -6248,6 +6469,7 @@ const library = [
    "003 - 1.3 - The Role of a Software Architect",
    "004 - 1.4 - Architectural Thinking",
    "005 - 1.5 - Architecture Development Lifecycle",
+   "006 - 2.1 - Architectural Drivers",
    "007 - 2.2 - Quality Attributes",
    "008 - 2.3 - Quality Attribute Scenarios",
    "009 - 2.4 - Architectural Tactics",
@@ -6511,6 +6733,86 @@ const library = [
   ]
  },
  {
+  "key": "statistics",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Statistics",
+   "002 - 1.2 - Data Types and Measurement",
+   "003 - 1.3 - Statistical Variables and Observations",
+   "004 - 1.4 - Data Collection and Study Design",
+   "005 - 1.5 - Bias, Error and Data Quality",
+   "006 - 2.1 - Frequency Distributions",
+   "007 - 2.2 - Visualizing Categorical Data",
+   "008 - 2.3 - Visualizing Numerical Data",
+   "009 - 2.4 - Visualizing Relationships",
+   "010 - 2.5 - Distribution Shape and Visual Interpretation"
+  ]
+ },
+ {
+  "key": "swift-ui",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to SwiftUI",
+   "002 - 1.2 - Xcode and SwiftUI Project Setup",
+   "003 - 1.3 - Application Structure and Lifecycle",
+   "004 - 1.4 - The SwiftUI View Model",
+   "005 - 1.5 - First SwiftUI Application",
+   "006 - 2.1 - Swift Fundamentals",
+   "007 - 2.2 - Collections and Data Transformations",
+   "008 - 2.3 - Structures, Classes and Enumerations",
+   "009 - 2.4 - Protocols, Extensions and Generics",
+   "010 - 2.5 - Closures, Property Wrappers and Result Builders"
+  ]
+ },
+ {
+  "key": "swift",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Programming",
+   "002 - 1.2 - Introduction to Swift",
+   "003 - 1.3 - Swift Development Environment",
+   "004 - 1.4 - Swift Program Structure",
+   "005 - 1.5 - Swift Syntax and Coding Conventions",
+   "006 - 2.1 - Constants and Variables",
+   "007 - 2.2 - Numeric and Boolean Data Types",
+   "008 - 2.3 - Arithmetic and Assignment Operators",
+   "009 - 2.4 - Comparison, Logical and Bitwise Operators",
+   "010 - 2.5 - Type Conversion and Console Programming"
+  ]
+ },
+ {
+  "key": "system-design",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to System Design",
+   "002 - 1.2 - Fundamental System Components",
+   "003 - 1.3 - System Quality Attributes",
+   "004 - 1.4 - System Design Principles",
+   "005 - 1.5 - System Design Documentation",
+   "006 - 2.1 - Functional Requirements",
+   "007 - 2.2 - Nonfunctional Requirements",
+   "008 - 2.3 - Workload and Access Pattern Analysis",
+   "009 - 2.4 - Domain and Data Modeling",
+   "010 - 2.5 - End-to-End Design Methodology"
+  ]
+ },
+ {
+  "key": "terraform",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Computing Infrastructure Fundamentals",
+   "002 - 1.2 - Cloud Computing Fundamentals",
+   "003 - 1.3 - Networking and Infrastructure Security",
+   "004 - 1.4 - Command-Line and API Foundations",
+   "005 - 1.5 - Infrastructure as Code Fundamentals",
+   "006 - 2.1 - Introduction to Terraform",
+   "007 - 2.2 - Terraform Core and Provider Architecture",
+   "008 - 2.3 - Terraform Desired State and Execution Model",
+   "009 - 2.4 - Terraform Project Structure",
+   "010 - 2.5 - Terraform Workflow and Infrastructure Safety"
+  ]
+ },
+ {
   "key": "typescript",
   "dir": "content/non-ai",
   "files": [
@@ -6614,6 +6916,70 @@ const library = [
    "100 - TS-U-100 - Project - Strictly Typed Data Processing CLI",
    "101 - TS-U-101 - Project - Typed Browser Application and API Client",
    "103 - TS-U-103 - Project - End-to-End Typed Service and Shared Contract Workspace"
+  ]
+ },
+ {
+  "key": "ui-ux-design",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Design",
+   "002 - 1.2 - Understanding User Interfaces",
+   "003 - 1.3 - Understanding User Experience",
+   "004 - 1.4 - User-Centered and Human-Centered Design",
+   "005 - 1.5 - Design Processes and Professional Roles",
+   "006 - 2.1 - Human Perception and Visual Attention",
+   "007 - 2.2 - Gestalt Principles",
+   "008 - 2.3 - Cognitive Load and Decision-Making",
+   "009 - 2.4 - Human-Computer Interaction Principles",
+   "010 - 2.5 - UX Laws and Behavioral Design"
+  ]
+ },
+ {
+  "key": "vector-databases",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Vector Database Fundamentals",
+   "002 - 1.2 - Traditional Databases Versus Vector Databases",
+   "003 - 1.3 - Semantic Search Fundamentals",
+   "004 - 1.4 - Vector Database Architecture",
+   "005 - 1.5 - Vector Retrieval Ecosystem",
+   "006 - 2.1 - Understanding Vectors",
+   "007 - 2.2 - Basic Vector Operations",
+   "008 - 2.3 - Vector Magnitude and Normalization",
+   "009 - 2.4 - Dot Products and Vector Angles",
+   "010 - 2.5 - High-Dimensional Vector Spaces"
+  ]
+ },
+ {
+  "key": "vuejs",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to Vue.js",
+   "002 - 1.2 - Web Development Foundations",
+   "003 - 1.3 - JavaScript Essentials for Vue",
+   "004 - 1.4 - Vue Development Environment",
+   "005 - 1.5 - Creating the First Vue Application",
+   "006 - 2.1 - Single-File Component Fundamentals",
+   "007 - 2.2 - Introduction to Options API",
+   "008 - 2.3 - Composition API Fundamentals",
+   "009 - 2.4 - Working with script setup",
+   "010 - 2.5 - Component Styling and File Organization"
+  ]
+ },
+ {
+  "key": "xml",
+  "dir": "content/non-ai",
+  "files": [
+   "001 - 1.1 - Introduction to XML",
+   "002 - 1.2 - XML Document Structure",
+   "003 - 1.3 - XML Elements and Attributes",
+   "004 - 1.4 - XML Characters and Special Constructs",
+   "005 - 1.5 - XML Well-Formedness and Syntax Errors",
+   "006 - 2.1 - XML Tree Representation",
+   "007 - 2.2 - XML Content Models",
+   "008 - 2.3 - Modeling Structured Data with XML",
+   "009 - 2.4 - XML Data Representation Conventions",
+   "010 - 2.5 - XML Document Design"
   ]
  }
 ];

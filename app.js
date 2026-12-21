@@ -3,6 +3,8 @@ const $ = s => document.querySelector(s);
 const icon = id => '<svg aria-hidden="true"><use href="#'+id+'"/></svg>';
 const escapeText = value => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const names = {
+  'bi-analyst':'BI Analyst',ios:'iOS',jquery:'jQuery','swift-ui':'SwiftUI',
+  'ui-ux-design':'UI/UX Design',vuejs:'Vue.js',xml:'XML',
   'aspnet-core':'ASP.NET Core','c-sharp':'C#',cpp:'C++','express-js':'Express.js',
   fastapi:'FastAPI', tensorflow:'TensorFlow', langchain:'LangChain', pytorch:'PyTorch',
   llmops:'LLMOps', mlops:'MLOps', devops:'DevOps', javascript:'JavaScript',
@@ -65,6 +67,7 @@ function carousel(el,controls,items,start,render,select){
       card.style.setProperty('--d',Math.abs(d));
       card.style.zIndex=10-Math.abs(d);
       const hidden=Math.abs(d)>3;
+      card.setAttribute('aria-hidden',String(hidden));
       card.style.opacity=hidden?0:1;
       card.inert=hidden;
       card.tabIndex=d===0?0:-1;
@@ -173,6 +176,7 @@ function draw(v){
   }else if(isShort){
     $('#title').textContent=shorts[i].name;results.className='single';
     results.innerHTML=shorts[i].img;
+    results.firstElementChild.alt=shorts[i].name+' — '+Array.from(new DOMParser().parseFromString(posters[i],'image/svg+xml').querySelectorAll('text'),node=>node.textContent).slice(4).join(' ');
     pager(i,shorts.length,j=>openView({type:'short',i:j},true));
   }else{
     $('#title').textContent='GradStudio Shorts';results.className='grid';
@@ -243,6 +247,12 @@ for(const button of document.querySelectorAll('[data-cat]'))button.onclick=()=>o
 $('#saved').onclick=()=>openView({type:'saved'});
 $('#all-shorts').onclick=()=>openView({type:'shorts'});
 const query=$('#query'),suggestions=$('#suggestions');
+const compact=matchMedia('(max-width: 480px)');
+function searchHint(){
+  query.placeholder=compact.matches?'Search lessons…':'Search subjects and lessons…';
+}
+compact.addEventListener('change',searchHint);
+searchHint();
 let selected=-1;
 function hideSuggestions(){
   suggestions.hidden=true;query.setAttribute('aria-expanded','false');selected=-1;
