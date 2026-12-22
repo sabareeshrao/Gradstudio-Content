@@ -1,4 +1,4 @@
-# Deploy compact homepage and research title fitting fd6473ff6458. No lesson content changes.
+# Deploy desktop-proportioned mobile hero and Studio 355997e1409b. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
