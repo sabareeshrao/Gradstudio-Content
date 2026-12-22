@@ -1,4 +1,4 @@
-# Deploy verified mobile chip carousels and corrected AI selector indices c38ac2b0e0f7. No lesson content changes.
+# Deploy stable native chip carousels c4b79e8c0852. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
