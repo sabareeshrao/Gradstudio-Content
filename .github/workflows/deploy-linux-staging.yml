@@ -1,4 +1,4 @@
-# Deploy expand-then-open research carousel 072b513aeae9. No lesson content changes.
+# Deploy expand-then-open research carousel with reliable resize test e60fdc738b87. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
