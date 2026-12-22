@@ -1,4 +1,4 @@
-# Deploy compact chip rails across all Engineering and Intelligence sections 23d4e518fee7. No lesson content changes.
+# Deploy responsive chip carousels with isolated regression runs ad575e65bbeb. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
