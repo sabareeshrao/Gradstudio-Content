@@ -1,4 +1,4 @@
-# Deploy refined mobile homepage and linked research covers ee9b00ceffee. No lesson content changes.
+# Deploy compact homepage and research title fitting fd6473ff6458. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
