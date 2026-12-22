@@ -1,0 +1,446 @@
+{
+  "ID-1": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Motivation"
+    },
+    {
+      "id": "1.2",
+      "title": "Transformer Architecture"
+    },
+    {
+      "id": "1.3",
+      "title": "Self-Attention Mechanism"
+    },
+    {
+      "id": "1.4",
+      "title": "Scaled Dot-Product Attention"
+    },
+    {
+      "id": "1.5",
+      "title": "Multi-Head Attention"
+    },
+    {
+      "id": "1.6",
+      "title": "Positional Encoding"
+    },
+    {
+      "id": "1.7",
+      "title": "Encoder, Decoder and Model Training"
+    },
+    {
+      "id": "1.8",
+      "title": "Experiments, Results and Research Impact"
+    }
+  ],
+  "ID-2": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Bidirectional Language Representation"
+    },
+    {
+      "id": "1.2",
+      "title": "BERT Input Representation"
+    },
+    {
+      "id": "1.3",
+      "title": "Bidirectional Transformer Encoder"
+    },
+    {
+      "id": "1.4",
+      "title": "Masked Language Modeling"
+    },
+    {
+      "id": "1.5",
+      "title": "Next Sentence Prediction and Pre-training"
+    },
+    {
+      "id": "1.6",
+      "title": "Fine-tuning for Language Understanding"
+    },
+    {
+      "id": "1.7",
+      "title": "Paper Experiments and Ablation Studies"
+    },
+    {
+      "id": "1.8",
+      "title": "Practical BERT Inference and Research Impact"
+    }
+  ],
+  "ID-3": [
+    {
+      "id": "1.1",
+      "title": "Research Background and ImageNet Classification"
+    },
+    {
+      "id": "1.2",
+      "title": "Convolutional Feature Learning"
+    },
+    {
+      "id": "1.3",
+      "title": "Pooling, Normalization and Visual Hierarchies"
+    },
+    {
+      "id": "1.4",
+      "title": "AlexNet Network Architecture"
+    },
+    {
+      "id": "1.5",
+      "title": "Training and Regularization"
+    },
+    {
+      "id": "1.6",
+      "title": "Paper Experiments and Evaluation"
+    },
+    {
+      "id": "1.7",
+      "title": "Reconstructing AlexNet and Research Impact"
+    }
+  ],
+  "ID-4": [
+    {
+      "id": "1.1",
+      "title": "Research Background and the Depth Degradation Problem"
+    },
+    {
+      "id": "1.2",
+      "title": "Residual Learning Fundamentals"
+    },
+    {
+      "id": "1.3",
+      "title": "Residual Blocks and Shortcut Mechanisms"
+    },
+    {
+      "id": "1.4",
+      "title": "Bottleneck Design and Full ResNet Architecture"
+    },
+    {
+      "id": "1.5",
+      "title": "Training Deep Residual Networks"
+    },
+    {
+      "id": "1.6",
+      "title": "Original Experiments and Evaluation"
+    },
+    {
+      "id": "1.7",
+      "title": "Practical Residual Network and Research Impact"
+    }
+  ],
+  "ID-5": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Generative Modeling"
+    },
+    {
+      "id": "1.2",
+      "title": "Generator and Discriminator Architecture"
+    },
+    {
+      "id": "1.3",
+      "title": "The Adversarial Minimax Objective"
+    },
+    {
+      "id": "1.4",
+      "title": "Alternating Training and Gradient Flow"
+    },
+    {
+      "id": "1.5",
+      "title": "Optimal Discriminator and Distribution Matching"
+    },
+    {
+      "id": "1.6",
+      "title": "Practical Optimization and Failure Modes"
+    },
+    {
+      "id": "1.7",
+      "title": "Paper Experiments and Evidence"
+    },
+    {
+      "id": "1.8",
+      "title": "Practical GAN Demonstration and Research Impact"
+    }
+  ],
+  "ID-6": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Distributed Word Representations"
+    },
+    {
+      "id": "1.2",
+      "title": "Preparing Text for Word Embedding Training"
+    },
+    {
+      "id": "1.3",
+      "title": "Continuous Bag-of-Words Architecture"
+    },
+    {
+      "id": "1.4",
+      "title": "Continuous Skip-Gram Architecture"
+    },
+    {
+      "id": "1.5",
+      "title": "Efficient Training and Hierarchical Softmax"
+    },
+    {
+      "id": "1.6",
+      "title": "Evaluating Learned Word Vector Geometry"
+    },
+    {
+      "id": "1.7",
+      "title": "Practical Embedding Experiment and Research Impact"
+    }
+  ],
+  "ID-7": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Learning Algorithms"
+    },
+    {
+      "id": "1.2",
+      "title": "Neural Turing Machine Architecture"
+    },
+    {
+      "id": "1.3",
+      "title": "Differentiable Memory Reading"
+    },
+    {
+      "id": "1.4",
+      "title": "Differentiable Memory Writing"
+    },
+    {
+      "id": "1.5",
+      "title": "Content-Based Memory Addressing"
+    },
+    {
+      "id": "1.6",
+      "title": "Location-Based Addressing and Addressing Pipeline"
+    },
+    {
+      "id": "1.7",
+      "title": "End-to-End Learning and Algorithm Experiments"
+    },
+    {
+      "id": "1.8",
+      "title": "Practical NTM Demonstration and Research Impact"
+    }
+  ],
+  "ID-8": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Biomedical Image Segmentation"
+    },
+    {
+      "id": "1.2",
+      "title": "Contracting Path and Feature Extraction"
+    },
+    {
+      "id": "1.3",
+      "title": "Expanding Path and Skip Connections"
+    },
+    {
+      "id": "1.4",
+      "title": "Complete Original U-Net Architecture and Prediction"
+    },
+    {
+      "id": "1.5",
+      "title": "Training with Few Annotated Images"
+    },
+    {
+      "id": "1.6",
+      "title": "Paper Experiments and Evaluation"
+    },
+    {
+      "id": "1.7",
+      "title": "Practical U-Net Demonstration and Research Impact"
+    }
+  ],
+  "ID-9": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Natural-Language Supervision"
+    },
+    {
+      "id": "1.2",
+      "title": "Dual-Encoder Architecture"
+    },
+    {
+      "id": "1.3",
+      "title": "Contrastive Similarity Matrix"
+    },
+    {
+      "id": "1.4",
+      "title": "Symmetric Contrastive Loss and Training"
+    },
+    {
+      "id": "1.5",
+      "title": "Zero-Shot Image Classification"
+    },
+    {
+      "id": "1.6",
+      "title": "Transfer Experiments and Evaluation"
+    },
+    {
+      "id": "1.7",
+      "title": "Limitations and Responsible Evaluation"
+    },
+    {
+      "id": "1.8",
+      "title": "Practical CLIP Workflows and Research Impact"
+    }
+  ],
+  "ID-11": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Scaling Language Models"
+    },
+    {
+      "id": "1.2",
+      "title": "GPT-3 Autoregressive Transformer Architecture"
+    },
+    {
+      "id": "1.3",
+      "title": "Language Model Pre-training and Scaling"
+    },
+    {
+      "id": "1.4",
+      "title": "In-Context Learning and Evaluation Settings"
+    },
+    {
+      "id": "1.5",
+      "title": "Inference and Task Completion Mechanisms"
+    },
+    {
+      "id": "1.6",
+      "title": "Original Benchmark Experiments and Results"
+    },
+    {
+      "id": "1.7",
+      "title": "Limitations, Contamination and Societal Considerations"
+    },
+    {
+      "id": "1.8",
+      "title": "Practical GPT-3-Style Demonstration and Research Impact"
+    }
+  ],
+  "ID-12": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Transformer-Based Image Recognition"
+    },
+    {
+      "id": "1.2",
+      "title": "Image Patches and Token Embeddings"
+    },
+    {
+      "id": "1.3",
+      "title": "Vision Transformer Encoder"
+    },
+    {
+      "id": "1.4",
+      "title": "Model Configurations and Computational Trade-offs"
+    },
+    {
+      "id": "1.5",
+      "title": "Pre-training and Transfer Learning"
+    },
+    {
+      "id": "1.6",
+      "title": "Original Experiments and Architectural Analysis"
+    },
+    {
+      "id": "1.7",
+      "title": "Practical Vision Transformer and Research Impact"
+    }
+  ],
+  "ID-13": [
+    {
+      "id": "1.1",
+      "title": "Research Background and the Game of Go"
+    },
+    {
+      "id": "1.2",
+      "title": "Board Representation and Supervised Policy Learning"
+    },
+    {
+      "id": "1.3",
+      "title": "Reinforcement Learning Policy through Self-Play"
+    },
+    {
+      "id": "1.4",
+      "title": "Value Network and Fast Rollout Policy"
+    },
+    {
+      "id": "1.5",
+      "title": "Monte Carlo Tree Search Foundations"
+    },
+    {
+      "id": "1.6",
+      "title": "AlphaGo's Policy- and Value-Guided Search"
+    },
+    {
+      "id": "1.7",
+      "title": "Original Experiments and Evidence"
+    },
+    {
+      "id": "1.8",
+      "title": "Practical Game Search Demonstration and Research Impact"
+    }
+  ],
+  "ID-14": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Neural Network Overfitting"
+    },
+    {
+      "id": "1.2",
+      "title": "Dropout Masking and Forward Computation"
+    },
+    {
+      "id": "1.3",
+      "title": "Training, Backpropagation and Parameter Updates"
+    },
+    {
+      "id": "1.4",
+      "title": "Inference Scaling and Approximate Model Averaging"
+    },
+    {
+      "id": "1.5",
+      "title": "Paper Experiments and Regularization Analysis"
+    },
+    {
+      "id": "1.6",
+      "title": "Practical Dropout Demonstration and Research Impact"
+    }
+  ],
+  "ID-15": [
+    {
+      "id": "1.1",
+      "title": "Research Background and Stochastic Gradient Optimization"
+    },
+    {
+      "id": "1.2",
+      "title": "First and Second Moment Estimation"
+    },
+    {
+      "id": "1.3",
+      "title": "Initialization Bias and Correction"
+    },
+    {
+      "id": "1.4",
+      "title": "Adam Parameter Update Rule"
+    },
+    {
+      "id": "1.5",
+      "title": "Adaptive Steps and Optimization Behavior"
+    },
+    {
+      "id": "1.6",
+      "title": "Original Experiments and Empirical Evidence"
+    },
+    {
+      "id": "1.7",
+      "title": "Practical Optimizer and Research Impact"
+    }
+  ]
+}
