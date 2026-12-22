@@ -1,4 +1,4 @@
-# Deploy shared reader responsive fix 2d0ba7b6122a. No lesson content changes.
+# Deploy tablet-density mobile discovery fix c1443e03a12b. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
