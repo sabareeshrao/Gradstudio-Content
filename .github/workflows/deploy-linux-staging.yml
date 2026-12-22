@@ -1,4 +1,4 @@
-# Deploy tablet-density mobile discovery fix c1443e03a12b. No lesson content changes.
+# Deploy refined mobile homepage and linked research covers ee9b00ceffee. No lesson content changes.
 name: Deploy GradStudio to Cloudflare staging
 
 on:
